@@ -236,6 +236,7 @@ Expose tools to Claude Desktop, Claude Code, or any MCP-compatible client.
 - **stdio** - For local process communication
 - **SSE** - Server-Sent Events for web clients
 - **HTTP Streaming** - Streamable HTTP for scalable deployments
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ```json
 // claude_desktop_config.json
